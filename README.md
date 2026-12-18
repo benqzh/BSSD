@@ -6,6 +6,7 @@
 
 The goal of BSSD is to use Baysian smoothing spine method with dependence structure to estimate the trend of a series with seasonal effect. 
 Email: zbq@qlu.edu.cn
+This work is supported by the NSF of Shandong Province (Grant No. ZR2023QA142).
 
 ## Installation
 
